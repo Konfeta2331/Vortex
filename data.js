@@ -2,7 +2,7 @@ const DATA = {
   "staff": [
     {
       "name": "Генеральный директор",
-      "role": "1111111",
+      "role": "",
       "callsign": "Фрукт"
     },
     {

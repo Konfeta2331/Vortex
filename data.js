@@ -2,40 +2,50 @@ const DATA = {
   "staff": [
     {
       "name": "Генеральный директор",
-      "role": "Глава ЧВК",
+      "role": "1111111",
       "callsign": "Фрукт"
     },
     {
       "name": "Заместитель ген. директора",
-      "role": "Заместитель",
+      "role": "",
       "callsign": "Конфета, Оскар, Сухой"
     },
     {
       "name": "Генеральный прокурор",
-      "role": "Прокурор",
+      "role": "",
       "callsign": "Рипер"
     }
   ],
   "docs": [
     {
       "title": "Общий устав",
-      "desc": "",
-      "url": ""
+      "desc": "Основной закон\n",
+      "url": "https://docs.google.com/document/d/1kANPvfpdSxFpxfXCXtqEn6tq-llEegixYkPVNNLLeXE/edit?usp=sharing"
     },
     {
       "title": "Уголовный кодекс",
-      "desc": "",
-      "url": ""
+      "desc": "Отраслевой закон",
+      "url": "https://docs.google.com/document/d/1-CLLuGSk-SWaEG5aVaInBMTfwde7ZPjX1I_OL3_nDyA/edit?usp=sharing"
     },
     {
       "title": "Административный кодекс",
-      "desc": "",
-      "url": ""
+      "desc": "Отраслевой закон",
+      "url": "https://docs.google.com/document/d/1OzaaLfjDYUCFrxdcWG-XkfrSyXnvg377kDURfVkxn8w/edit?usp=sharing"
     },
     {
       "title": "Архив",
-      "desc": "",
-      "url": ""
+      "desc": "Подзаконный акт",
+      "url": "https://docs.google.com/document/d/1TEHZqTwFokGNBx6Qn87rEe9xJdILs_WVk17xim-oxLA/edit?usp=sharing"
+    },
+    {
+      "title": "Судебный кодекс",
+      "desc": "Подзаконный акт",
+      "url": "https://docs.google.com/document/d/1BwoRHf-dtFU5w5lvGEg-FmIMnqVaulx7hE4RRyUlEiE/edit?usp=sharing"
+    },
+    {
+      "title": "Полномочия руководства",
+      "desc": "Подзаконный акт",
+      "url": "https://docs.google.com/document/d/1l3I-oXLs9Oehgb-72AzkxQztPNlK7dthb1U5kp4sZH8/edit?usp=sharing"
     }
   ],
   "news": [
@@ -43,6 +53,11 @@ const DATA = {
       "date": "2026-01-05",
       "title": "Создание ЧВК",
       "text": "В этот день был создан ЧВК VORTEX"
+    },
+    {
+      "date": "11",
+      "title": "11",
+      "text": "11"
     }
   ],
   "contacts": "",

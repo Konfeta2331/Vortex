@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VORTEX | ЧВК</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --bg: #07060a;
+    --bg2: #120b1f;
+    --card: rgba(22, 14, 34, 0.85);
+    --border: #2e1f47;
+    --text: #d8d2e3;
+    --muted: #9b8fb0;
+    --accent: #f2ecff;
+    --danger: #8b2fc9;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: #050408;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(123, 44, 191, 0.35), transparent 55%),
+      radial-gradient(circle at 80% 70%, rgba(88, 28, 135, 0.30), transparent 50%),
+      linear-gradient(135deg, #050408 0%, #0d0716 40%, #1a0b2e 70%, #2a1046 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  header {
+    background: linear-gradient(180deg, rgba(10, 6, 16, 0.95), rgba(18, 11, 31, 0.85));
+    border-bottom: 2px solid var(--border);
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    position: sticky; top:0; z-index:100;
+    backdrop-filter: blur(6px);
+  }
+  header img { height: 70px; width: 70px; object-fit: contain; border-radius: 50%; }
+  header h1 {
+    font-size: 2rem; letter-spacing: 6px; font-weight: 800;
+    color: var(--accent); text-transform: uppercase;
+  }
+  header p { color: var(--muted); font-size: .85rem; letter-spacing: 2px; }
+  nav {
+    display: flex; gap: .5rem; padding: 1rem 2rem;
+    background: rgba(18, 11, 31, 0.85);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap; position: sticky; top: 98px; z-index: 99;
+    backdrop-filter: blur(6px);
+  }
+  nav a {
+    color: var(--muted); text-decoration:none; padding: .5rem 1rem;
+    border-radius: 6px; font-weight: 600; letter-spacing: 1px;
+    font-size: .9rem; transition: all .2s;
+  }
+  nav a:hover { background: var(--card); color: var(--accent); }
+  main { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+  section { margin-bottom: 3rem; }
+  section h2 {
+    font-size: 1.4rem; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-left: 4px solid var(--danger);
+    padding-left: 1rem; margin-bottom: 1.5rem;
+  }
+  .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px; padding: 1.25rem; transition: all .2s;
+    backdrop-filter: blur(4px);
+  }
+  .card:hover { border-color: #7b2cbf; transform: translateY(-2px); box-shadow: 0 0 18px rgba(123, 44, 191, 0.35); }
+  .card h3 { color: var(--accent); font-size: 1.05rem; margin-bottom: .4rem; letter-spacing: .5px; }
+  .card p { color: var(--muted); font-size: .9rem; }
+  .card .tag {
+    display: inline-block; background: #1f2937; color: #9ca3af;
+    font-size: .7rem; padding: .15rem .5rem; border-radius: 4px;
+    margin-top: .6rem; letter-spacing: 1px; text-transform: uppercase;
+  }
+  .doc-link {
+    display: inline-flex; align-items:center; gap:.4rem;
+    margin-top:.8rem; color: var(--accent); text-decoration:none;
+    font-weight:600; font-size:.85rem; border-bottom:1px solid var(--border);
+    padding-bottom:.2rem; transition: border-color .2s;
+  }
+  .doc-link:hover { border-color: var(--danger); }
+  .news-item {
+    background: var(--card);
+    border-left: 3px solid var(--danger);
+    padding: 1rem 1.25rem; border-radius: 6px; margin-bottom: .8rem;
+    backdrop-filter: blur(4px);
+  }
+  .news-item .date { color: var(--muted); font-size: .75rem; letter-spacing: 1px; }
+  .news-item h3 { color: var(--accent); margin: .3rem 0; font-size: 1rem; }
+  .terms-list { display: flex; flex-direction: column; gap: .6rem; }
+  .term-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--danger);
+    border-radius: 6px;
+    padding: .8rem 1rem;
+    backdrop-filter: blur(4px);
+  }
+  .term-item h3 { color: var(--accent); font-size: 1rem; margin-bottom: .3rem; letter-spacing: .5px; }
+  .term-item p { color: var(--muted); font-size: .9rem; }
+  footer {
+    text-align:center; padding: 2rem; color: var(--muted);
+    border-top: 1px solid var(--border); font-size: .8rem; letter-spacing: 1px;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.4rem; letter-spacing: 3px; }
+    header img { height: 50px; width: 50px; }
+    nav { top: 76px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="VORTEX Logo" onerror="this.style.display='none'">
+  <div>
+    <h1>VORTEX</h1>
+    <p>ЧАСТНАЯ ВОЕННАЯ КОМПАНИЯ</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#home">Главная</a>
+  <a href="#staff">Состав</a>
+  <a href="#docs">Документы</a>
+  <a href="#charters">Уставы отрядов</a>
+  <a href="#terms">Термины</a>
+  <a href="#news">Новости</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+
+<main>
+  <section id="home">
+    <h2>О подразделении</h2>
+    <p style="color:var(--muted); max-width:700px;">
+      VORTEX — частная военная компания. Дисциплина, точность, результат.
+      Внутренний портал: личный состав, регламенты и оперативная информация.
+    </p>
+  </section>
+
+  <section id="staff">
+    <h2>Личный состав</h2>
+    <div class="grid" id="staff-grid"></div>
+  </section>
+
+  <section id="docs">
+    <h2>Документы</h2>
+    <div class="grid" id="docs-grid"></div>
+  </section>
+
+  <section id="charters">
+    <h2>Уставы отрядов</h2>
+    <div class="grid" id="charters-grid"></div>
+  </section>
+
+  <section id="terms">
+    <h2>Термины</h2>
+    <div class="terms-list" id="terms-list"></div>
+  </section>
+
+  <section id="news">
+    <h2>Новости</h2>
+    <div id="news-list"></div>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты / Связь</h2>
+    <div class="card" style="max-width:500px;">
+      <h3>Каналы связи</h3>
+      <p id="contacts-text"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  VORTEX © <span id="year"></span> — Внутренний портал
+</footer>
+
+<script src="data.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function renderAll(data) {
+    document.getElementById('staff-grid').innerHTML = (data.staff || []).map(s => `
+      <div class="card">
+        <h3>${s.name}</h3>
+        <p>${s.role}</p>
+        <span class="tag">${s.callsign || 'Без позывного'}</span>
+      </div>
+    `).join('');
+
+    document.getElementById('docs-grid').innerHTML = (data.docs || []).map(d => `
+      <div class="card">
+        <h3>${d.title}</h3>
+        <p>${d.desc || ''}</p>
+        <a class="doc-link" href="${d.url}" target="_blank" rel="noopener">📄 Открыть документ →</a>
+      </div>
+    `).join('');
+
+    document.getElementById('charters-grid').innerHTML = (data.charters || []).map(c => `
+      <div class="card">
+        <h3>${c.title}</h3>
+        <p>${c.desc || ''}</p>
+        <a class="doc-link" href="${c.url}" target="_blank" rel="noopener">📄 Открыть устав →</a>
+      </div>
+    `).join('');
+
+    document.getElementById('terms-list').innerHTML = (data.terms || []).map(t => `
+      <div class="term-item">
+        <h3>${t.term}</h3>
+        <p>${t.def}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('news-list').innerHTML = (data.news || []).map(n => `
+      <div class="news-item">
+        <span class="date">${n.date}</span>
+        <h3>${n.title}</h3>
+        <p style="color:var(--muted); font-size:.9rem;">${n.text}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('contacts-text').innerHTML = data.contacts || '';
+  }
+
+  // рендер из data.js
+  if (typeof DATA !== 'undefined') renderAll(DATA);
+
+  // локальные правки из админки (localStorage) имеют приоритет
+  try {
+    const saved = localStorage.getItem('vortex_data');
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed && parsed.staff) renderAll(parsed);
+    }
+  } catch(e) { console.warn('local override failed', e); }
+</script>
+</body>
+</html>

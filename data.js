@@ -2,7 +2,7 @@ const DATA = {
   "staff": [
     {
       "name": "Генеральный директор",
-      "role": "",
+      "role": "1111111",
       "callsign": "Фрукт"
     },
     {
@@ -48,14 +48,6 @@ const DATA = {
       "url": "https://docs.google.com/document/d/1l3I-oXLs9Oehgb-72AzkxQztPNlK7dthb1U5kp4sZH8/edit?usp=sharing"
     }
   ],
-  "news": [
-    {
-      "date": "2026-01-05",
-      "title": "Создание ЧВК",
-      "text": "В этот день был создан ЧВК VORTEX"
-    }
-  ],
-  "contacts": "",
   "charters": [
     {
       "title": "Устав ООР",
@@ -160,5 +152,18 @@ const DATA = {
       "term": "Зона «Зелёная»",
       "def": "Место отсутствия угрозы"
     }
-  ]
+  ],
+  "news": [
+    {
+      "date": "2027-01-05",
+      "title": "Создание ЧВК",
+      "text": "В этот день был создан ЧВК VORTEX"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Создание сайта",
+      "text": "Ох, блять, пошел в пизду"
+    }
+  ],
+  "contacts": ""
 };

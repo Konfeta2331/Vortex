@@ -14,6 +14,11 @@ const DATA = {
       "name": "Генеральный Прокурор",
       "role": "",
       "callsign": "Рипер"
+    },
+    {
+      "name": "йцу",
+      "role": "йцу",
+      "callsign": "йцу"
     }
   ],
   "docs": [

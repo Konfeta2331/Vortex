@@ -58,6 +58,11 @@ const DATA = {
       "date": "11",
       "title": "11",
       "text": "11"
+    },
+    {
+      "date": "11",
+      "title": "123",
+      "text": "11"
     }
   ],
   "contacts": "",
